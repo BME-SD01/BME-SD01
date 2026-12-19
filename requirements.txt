@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+PyQt6
+bleak
+smbus2; sys_platform == "linux"
